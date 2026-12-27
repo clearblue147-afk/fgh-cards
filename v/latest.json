@@ -1,7 +1,1 @@
-{
- "code": 703,
- "name": "1.7.0699",
- "url": "https://aka.doubaocdn.com/s/0u1FKfqYgF",
- "note": "小屏底栏重做：7格窗口循环、文字不再被压成f...",
- "at": 1798369833967
-}
+{"code": 704, "name": "1.7.0700", "url": "https://aka.doubaocdn.com/s/9ujMOKQDIA", "note": "小屏底栏切栏改为按真实距离一路滚过去，个人点主页不再瞬间跳回开头", "at": 1766845200000}
