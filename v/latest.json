@@ -1,1 +1,1 @@
-{"code": 714, "name": "1.7.0710", "url": "https://aka.doubaocdn.com/s/GJsKq9NEyI", "note": "切换账号页去掉修改密码/登出；加账号做成账号横卡样式，点进去底部是注册新账号，ID 随机且不与现有重复", "at": 1766851200000}
+{"code": 715, "name": "1.7.0711", "url": "https://aka.doubaocdn.com/s/LeMNaFTm3f", "note": "账号资料（名称/简介/标签/推荐/公开开关/头像/背景图）按 ID 隔离，新注册账号从空白开始", "at": 1766851800000}
