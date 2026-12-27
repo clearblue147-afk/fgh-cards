@@ -1,7 +1,7 @@
 {
- "code": 702,
- "name": "1.7.0698",
- "url": "https://aka.doubaocdn.com/s/bHfzTOsQH0",
- "note": "小屏底栏5格横滑循环；体检缺库不再闪退；精简模式可关",
- "at": 1798369546456
+ "code": 703,
+ "name": "1.7.0699",
+ "url": "https://aka.doubaocdn.com/s/0u1FKfqYgF",
+ "note": "小屏底栏重做：7格窗口循环、文字不再被压成f...",
+ "at": 1798369833967
 }
