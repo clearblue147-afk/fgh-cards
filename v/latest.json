@@ -1,1 +1,1 @@
-{"code": 720, "name": "1.7.0716", "url": "https://aka.doubaocdn.com/s/fzWktuXOWt", "note": "检测更新不再被过期保留消息挡住：比对版本号，不够新就查 GitHub 并取较大者", "at": 1766856600000}
+{"code": 721, "name": "1.7.0717", "url": "https://aka.doubaocdn.com/s/GryqPaX5W1", "note": "切换账号不再看起来被清空：每个账号读自己的本机头像与名字，升级不再删账号数据", "at": 1766858100000}
