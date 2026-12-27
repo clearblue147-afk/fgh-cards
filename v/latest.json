@@ -1,7 +1,7 @@
 {
- "code": 701,
- "name": "1.7.0697",
- "url": "https://aka.doubaocdn.com/s/6N77UrbrV0",
- "note": "修按钮被挤成竖条；底栏色块连点续走不回弹",
- "at": 1798368628230
+ "code": 702,
+ "name": "1.7.0698",
+ "url": "https://aka.doubaocdn.com/s/bHfzTOsQH0",
+ "note": "小屏底栏5格横滑循环；体检缺库不再闪退；精简模式可关",
+ "at": 1798369546456
 }
