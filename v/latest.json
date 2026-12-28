@@ -1,1 +1,1 @@
-{"code": 747, "name": "1.7.0743", "url": "https://aka.doubaocdn.com/s/lIBi4snId0", "note": "称号预设收成前五+更多+自定义；在线改成五分钟加密心跳，绿点/灰点", "at": 1798424517313}
+{"code": 748, "name": "1.7.0744", "url": "https://aka.doubaocdn.com/s/zVJYqQy0XX", "note": "修复管理层打开即崩：账号行绿点重复 addView 导致 child already has a parent", "at": 1798425267738}
