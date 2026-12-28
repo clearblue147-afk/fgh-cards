@@ -1,1 +1,1 @@
-{"code": 745, "name": "1.7.0741", "url": "https://aka.doubaocdn.com/s/F8zOssjBhV", "note": "称号预设扩充；五排颜色都支持三原色滑杆+色码自定义", "at": 1798423220722}
+{"code": 746, "name": "1.7.0742", "url": "https://aka.doubaocdn.com/s/7WI9UkK9YV", "note": "修复启动更新检查：老用户被首次同步的提前 return 挡住，现在每次打开都查", "at": 1798423468741}
