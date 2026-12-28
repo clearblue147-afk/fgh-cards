@@ -1,1 +1,1 @@
-{"code": 746, "name": "1.7.0742", "url": "https://aka.doubaocdn.com/s/7WI9UkK9YV", "note": "修复启动更新检查：老用户被首次同步的提前 return 挡住，现在每次打开都查", "at": 1798423468741}
+{"code": 747, "name": "1.7.0743", "url": "https://aka.doubaocdn.com/s/lIBi4snId0", "note": "称号预设收成前五+更多+自定义；在线改成五分钟加密心跳，绿点/灰点", "at": 1798424517313}
