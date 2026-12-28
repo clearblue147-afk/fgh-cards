@@ -1,1 +1,1 @@
-{"code": 791, "name": "1.7.0787", "url": "https://aka.doubaocdn.com/s/LdlAQUxFOx", "note": "清账改为留最小已删除标记(不再发空目录)+删本机快照条目，管理库不再残留；注销页加重建本机快照", "at": 1798495000734}
+{"code": 792, "name": "1.7.0788", "url": "https://aka.doubaocdn.com/s/IXDza5Gv9K", "note": "用户列表人数改成只算能显示的人，注销/已删不再占一个名额", "at": 1798495539265}
