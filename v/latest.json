@@ -1,1 +1,1 @@
-{"code": 748, "name": "1.7.0744", "url": "https://aka.doubaocdn.com/s/zVJYqQy0XX", "note": "修复管理层打开即崩：账号行绿点重复 addView 导致 child already has a parent", "at": 1798425267738}
+{"code": 749, "name": "1.7.0745", "url": "https://aka.doubaocdn.com/s/OsuNGGJrNT", "note": "总下载改成按次数累计，全网汇总：每次从软件内下载新版都加一", "at": 1798426124495}
