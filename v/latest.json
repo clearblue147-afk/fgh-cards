@@ -1,1 +1,1 @@
-{"code": 856, "name": "1.7.0852", "url": "https://aka.doubaocdn.com/s/ILjm2RDmVb", "note": "全量排查：lint 340→0；修指纹/自检崩溃/限流/矢量图标/后台动画降耗", "at": 1798554482802}
+{"code": 857, "name": "1.7.0853", "url": "https://aka.doubaocdn.com/s/sHY4KJVv04", "note": "结构债清理：删 200 个死图标(-468KB res)、等级曲线迁 Kotlin 模块并预算成表、名片列表经验读取去掉重复 JSON 解析、修正上一版删代码留下的注释/缩进错位", "at": 1798583469929}
