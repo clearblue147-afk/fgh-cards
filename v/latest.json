@@ -1,1 +1,1 @@
-{"code": 843, "name": "1.7.0839", "url": "https://aka.doubaocdn.com/s/yfSYy9YaV0", "note": "检测更新不再立刻重建页面（弹窗不会再被刷掉）；读版本只问4台服务器", "at": 1798533060985}
+{"code": 844, "name": "1.7.0840", "url": "https://aka.doubaocdn.com/s/ErKJEEKZvi", "note": "管理层分块：点标题先出载入中转圈，排队一次只建一块，整块在离屏容器建好再一次性塞入；收起再点开不再变空", "at": 1798535446627}
