@@ -1,1 +1,1 @@
-{"code": 857, "name": "1.7.0853", "url": "https://aka.doubaocdn.com/s/sHY4KJVv04", "note": "结构债清理：删 200 个死图标(-468KB res)、等级曲线迁 Kotlin 模块并预算成表、名片列表经验读取去掉重复 JSON 解析、修正上一版删代码留下的注释/缩进错位", "at": 1798583469929}
+{"code": 858, "name": "1.7.0854", "url": "https://aka.doubaocdn.com/s/igwuZfaUVD", "note": "管理页无响应治理：定时器读目录改后台、用户列表超40人分批挂行、14处裸线程收进统一4线程池；等级曲线Kotlin化；发布失败原因落日志", "at": 1798587217962}
