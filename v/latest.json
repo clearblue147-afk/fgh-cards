@@ -1,1 +1,1 @@
-{"code": 899, "name": "1.7.0895", "url": "https://aka.doubaocdn.com/s/EmUC4FDhYi", "note": "用户列表按 ID 去重：同一人不再出现多条；Gitee 通道实测可列出用户", "at": 1798637646930}
+{"code": 900, "name": "1.7.0896", "url": "https://aka.doubaocdn.com/s/CZyUpKksVN", "note": "同 ID 重复条目自动归并清理：保留最新一条，旧的从 Gitee 索引分片里删掉", "at": 1798638334465}
