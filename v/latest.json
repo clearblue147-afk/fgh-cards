@@ -1,1 +1,1 @@
-{"code": 908, "name": "1.8.0904", "url": "https://aka.doubaocdn.com/s/XliDavB6OG", "note": "第二轮风格适配：签到页玻璃/新春底、风格预览卡、导航宋体、按压色", "at": 1798651062525}
+{"code": 909, "name": "1.8.0905", "url": "https://aka.doubaocdn.com/s/GuV7efSuQM", "note": "新春子页入场动效 + 管理层批量撤销/清理改为回调串行，不再占后台线程", "at": 1798652158334}
