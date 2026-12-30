@@ -1,1 +1,1 @@
-{"code": 888, "name": "1.7.0884", "url": "https://aka.doubaocdn.com/s/d7FlJUhIIs", "note": "内置中转 503 不再拖住发布：云端成功即算已上传，进页面不再白等", "at": 1798609713177}
+{"code": 889, "name": "1.7.0885", "url": "https://aka.doubaocdn.com/s/uwVONochoE", "note": "发布后当场回读校验：EMQX 公共 broker 不保存保留消息，改用能存的 codenow", "at": 1798623865866}
