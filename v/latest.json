@@ -1,1 +1,1 @@
-{"code": 918, "name": "1.8.0914", "url": "https://aka.doubaocdn.com/s/P1UNKn9QFW", "note": "备用下载地址可走仓库文件 v/backup.json，换云盘链接不用重新打包", "at": 1798659647862}
+{"code": 919, "name": "1.8.0915", "url": "https://aka.doubaocdn.com/s/pP6ek2XyJs", "note": "更新锁保存改成先写 Gitee 再并发发云端（修「连接不上/存不了」）；备用链接支持云盘提取码", "at": 1798661239339}
