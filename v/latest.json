@@ -1,1 +1,1 @@
-{"code": 909, "name": "1.8.0905", "url": "https://aka.doubaocdn.com/s/GuV7efSuQM", "note": "新春子页入场动效 + 管理层批量撤销/清理改为回调串行，不再占后台线程", "at": 1798652158334}
+{"code": 910, "name": "1.8.0906", "url": "https://aka.doubaocdn.com/s/nsFMkesG45", "note": "公告已读回执 Gitee 兜底、主线程镜像不再误报上传失败", "at": 1798652325767}
