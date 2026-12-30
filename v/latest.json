@@ -1,1 +1,1 @@
-{"code": 917, "name": "1.8.0913", "url": "https://aka.doubaocdn.com/s/gdV7YhUMqm", "note": "更新锁支持备用下载地址（云盘兜底）", "at": 1798659138890}
+{"code": 918, "name": "1.8.0914", "url": "https://aka.doubaocdn.com/s/P1UNKn9QFW", "note": "备用下载地址可走仓库文件 v/backup.json，换云盘链接不用重新打包", "at": 1798659647862}
