@@ -1,1 +1,1 @@
-{"code": 897, "name": "1.7.0893", "url": "https://aka.doubaocdn.com/s/sPtV7R3p96", "note": "第二批：注册凭据五层加密后才上传（PBKDF2+ID绑定+AES-256-GCM+混淆+HMAC校验），老v2明文仍兼容；统计补 Gitee 索引，broker 全不通时统计页也能读出来", "at": 1798633770791}
+{"code": 898, "name": "1.7.0894", "url": "https://aka.doubaocdn.com/s/Zy4U41V8V5", "note": "用户页与云名片页来源新增 Gitee 独立通道：Gitee/云端/GitHub 三条各读各的、可切换，上传仍按 Gitee 优先；顺带修主线程镜像与写失败重试", "at": 1798636026451}
