@@ -1,1 +1,1 @@
-{"code": 904, "name": "1.8.0900", "url": "https://aka.doubaocdn.com/s/bahVn4JoUS", "note": "1.8：全软件上传口统一 Gitee 优先；修镜像上限/失败去重/写后回读；报错日志加 Gitee 索引可列回", "at": 1798641901846}
+{"code": 905, "name": "1.8.0901", "url": "https://aka.doubaocdn.com/s/VQGvGDD0qM", "note": "1.8.0901 全工程自检：修在线心跳未启动、9 处后台线程摸界面、合集/留言/等级补 Gitee 读、索引合并写入、缓存不超 64KB", "at": 1798643285328}
