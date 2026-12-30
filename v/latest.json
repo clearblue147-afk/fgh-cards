@@ -1,1 +1,1 @@
-{"code": 894, "name": "1.7.0890", "url": "https://aka.doubaocdn.com/s/jULmABFDJM", "note": "称号/统计/全局开关也改走 Gitee 优先；发布补 GitHub 镜像第三路", "at": 1798631728963}
+{"code": 895, "name": "1.7.0891", "url": "https://aka.doubaocdn.com/s/qzbNuCh1ID", "note": "本机个人信息加密：名单快照/自己的名片/名片副本/待发草稿改用 AES-256-GCM 密文落盘（密钥在系统 Keystore），老明文读一次即自动转密文；名字、简介改为加密存储", "at": 1798632256644}
