@@ -1,1 +1,1 @@
-{"code": 881, "name": "1.7.0877", "url": "https://aka.doubaocdn.com/s/DXdxTtT7Dd", "note": "应用库窄抽屉分段/按钮可横向滑动且计数不再被切；furry 网站页固定分页条（上一页/页码/下一页/跳）", "at": 1798604586567}
+{"code": 882, "name": "1.7.0878", "url": "https://aka.doubaocdn.com/s/iZArImC0Z9", "note": "云端用户目录改两台并发读、单台预算 1.8s/1.6s，读到一台就先回一版本机快照+新数据", "at": 1798605089388}
