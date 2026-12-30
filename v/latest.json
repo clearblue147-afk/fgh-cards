@@ -1,1 +1,1 @@
-{"code": 865, "name": "1.7.0861", "url": "https://aka.doubaocdn.com/s/fQ50TBh8cn", "note": "lint 归零（300→0）：TLS 降级加白名单、8 类问题真修、其余逐条写明理由", "at": 1798591536559}
+{"code": 866, "name": "1.7.0862", "url": "https://aka.doubaocdn.com/s/VHu9IXFP6X", "note": "整轮复查：云端连接闸门收紧、卡死列表兜底、865 处空 catch 全部留痕、零引用方法清零", "at": 1798592221150}
