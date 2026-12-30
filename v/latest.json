@@ -1,1 +1,1 @@
-{"code": 863, "name": "1.7.0859", "url": "https://aka.doubaocdn.com/s/IxB9TT8fYb", "note": "清理死代码 21 处、接回插件权限总览、修好「忽略此版本」从未生效", "at": 1798590803470}
+{"code": 864, "name": "1.7.0860", "url": "https://aka.doubaocdn.com/s/X3io29pzaT", "note": "清 10 个零引用字段与 73 条无用资源，包体 -21KB", "at": 1798591181725}
