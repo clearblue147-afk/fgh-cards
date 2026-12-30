@@ -1,1 +1,1 @@
-{"code": 900, "name": "1.7.0896", "url": "https://aka.doubaocdn.com/s/CZyUpKksVN", "note": "同 ID 重复条目自动归并清理：保留最新一条，旧的从 Gitee 索引分片里删掉", "at": 1798638334465}
+{"code": 901, "name": "1.7.0897", "url": "https://aka.doubaocdn.com/s/p5HUmy3VQz", "note": "同账号多 ID 自愈：索引写入安装标识，换 ID 后旧条目自动归并删除；已清掉测试号残留 FwnO1714156767", "at": 1798638750251}
