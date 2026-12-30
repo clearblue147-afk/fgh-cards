@@ -1,1 +1,1 @@
-{"code": 919, "name": "1.8.0915", "url": "https://aka.doubaocdn.com/s/pP6ek2XyJs", "note": "更新锁保存改成先写 Gitee 再并发发云端（修「连接不上/存不了」）；备用链接支持云盘提取码", "at": 1798661239339}
+{"code": 920, "name": "1.8.0916", "url": "https://aka.doubaocdn.com/s/0DRUzMVOaW", "note": "全局防连点：整页按钮 620ms 内只放行一次并回一句提示；Gitee 写通道同一文件不并发写", "at": 1798662384429}
