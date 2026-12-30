@@ -1,1 +1,1 @@
-{"code": 864, "name": "1.7.0860", "url": "https://aka.doubaocdn.com/s/X3io29pzaT", "note": "清 10 个零引用字段与 73 条无用资源，包体 -21KB", "at": 1798591181725}
+{"code": 865, "name": "1.7.0861", "url": "https://aka.doubaocdn.com/s/fQ50TBh8cn", "note": "lint 归零（300→0）：TLS 降级加白名单、8 类问题真修、其余逐条写明理由", "at": 1798591536559}
