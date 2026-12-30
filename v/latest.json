@@ -1,1 +1,1 @@
-{"code": 872, "name": "1.7.0868", "url": "https://aka.doubaocdn.com/s/Db9DchV5co", "note": "首页转盘 8 条内容仍是 16 格；功能一览改九格并能点；转盘每帧只画看得见的几条", "at": 1798595765446}
+{"code": 873, "name": "1.7.0869", "url": "https://aka.doubaocdn.com/s/cTQCDcndDo", "note": "后台与静止页面不再被逐帧叫醒：帧监控、看门狗、注销巡检、通知刷新全部改为按需", "at": 1798596186599}
