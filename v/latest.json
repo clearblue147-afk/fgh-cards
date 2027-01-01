@@ -1,1 +1,1 @@
-{"code": 920, "name": "1.8.0916", "url": "https://aka.doubaocdn.com/s/0DRUzMVOaW", "note": "全局防连点：整页按钮 620ms 内只放行一次并回一句提示；Gitee 写通道同一文件不并发写", "at": 1798662384429}
+{"code": 921, "name": "1.8.0917", "url": "https://aka.doubaocdn.com/s/lzeEeOYKVx", "note": "首次安装四页引导：注册/头像背景/名称简介标签/自动上传，页头显示第N/4页，切换带动画；设置里可重看；液态玻璃下铺壁纸并给页头描边", "at": 1798785263869}
